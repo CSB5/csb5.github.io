@@ -1,5 +1,48 @@
 - year: 2026
   publications:
+  - title: Malassezia and the Asian menopausal skin
+    authors:
+    - Davient B
+    - Rikhraj JK
+    - Ravikrishnan A
+    - Rozario P
+    - Leong C
+    - Mohamed Naim AN
+    - Chan N; HELIOS Study Team; Common J
+    - Chambers JC
+    - Yew YW
+    - Loh M
+    - Nagarajan N
+    - Dawson TL Jr
+    doi: 10.1038/s41522-026-01119-z
+    journal: NPJ Biofilms Microbiomes
+    date: '2026-08-06'
+    keywords:
+    - Skin Microbiome
+  - title: Gut microbiome patterns in a multi-ethnic Asian population within a shared
+      urban environment
+    authors:
+    - Zhou R
+    - Shen X
+    - Mina TH
+    - Agrawal KR
+    - Low DY
+    - Kang JX
+    - Teo JJY
+    - How SHC
+    - Lam BCC
+    - Wang T
+    - Chong CW; HELIOS Study Team; Sung JJY
+    - Nagarajan N
+    - Ali Y
+    - Chambers JC
+    - Wong SH
+    doi: 10.1080/19490976.2026.2760062
+    journal: Gut Microbes
+    date: '2026-12-31'
+    keywords:
+    - Environmental Microbiomes
+    - Gut Microbiome
   - title: '"Swab-and-Stain" Nanoparticle Assay for Detection of PBP2a-Expressing
       Methicillin-Resistant Staphylococcus aureus Toward Point-of-Need Environmental
       Surveillance'
@@ -1533,27 +1576,6 @@
     keywords:
     - Environmental Microbiomes
     - Gut Microbiome
-  - title: 'Author Correction: Determination of isoform-specific RNA structure with
-      nanopore long reads'
-    authors:
-    - Aw JGA
-    - Lim SW
-    - Wang JX
-    - Lambert FRP
-    - Tan WT
-    - Shen Y
-    - Zhang Y
-    - Kaewsapsak P
-    - Li C
-    - Ng SB
-    - Vardy LA
-    - Tan MH
-    - Nagarajan N
-    - Wan Y
-    doi: 10.1038/s41587-020-00755-w
-    journal: Nat Biotechnol
-    date: 2021-03
-    keywords: []
   - title: Determination of isoform-specific RNA structure with nanopore long reads
     authors:
     - Aw JGA
@@ -1628,7 +1650,7 @@
     - Tan DSW
     - Tan IB
     - Newell EW
-    doi: 10.1016/j.xcrm.2020.100039
+    doi: 10.1038/s41587-020-00755-w
     journal: Cell Rep Med
     date: '2020-06-23'
     keywords:
@@ -2997,9 +3019,18 @@
     - Low L
     - Hibberd ML
     - Nagarajan N
-    doi: 10.1038/nrg3367
+    doi: 10.1371/journal.pone.0060811
     journal: PLoS One
     date: '2013-04-08'
+    keywords:
+    - Metagenomic Tech
+  - title: Sequence assembly demystified
+    authors:
+    - Nagarajan N
+    - Pop M
+    doi: 10.1038/nrg3367
+    journal: Nat Rev Genet
+    date: 2013-03
     keywords:
     - Metagenomic Tech
   - title: The draft genome of sweet orange (Citrus sinensis)
