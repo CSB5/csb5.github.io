@@ -1,0 +1,953 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1148 550" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Artboard1" transform="matrix(0.763333,0,0,0.826599,-42.2183,-26.8284)">
+        <rect x="55.308" y="32.456" width="1502.69" height="664.616" style="fill:none;"/>
+        <g transform="matrix(2.1108e-17,-0.318336,0.114631,6.48188e-18,1269.13,317.042)">
+            <path d="M548.731,1975.37L548.731,2091.64" style="fill:none;stroke:black;stroke-width:21.25px;"/>
+        </g>
+        <g transform="matrix(2.1108e-17,-0.318336,0.114631,6.48188e-18,1269.13,393.504)">
+            <path d="M548.731,1975.37L548.731,2091.64" style="fill:none;stroke:black;stroke-width:21.25px;"/>
+        </g>
+        <g transform="matrix(1.30618,0,0,1.20978,55.0391,-2269.63)">
+            <rect x="38.91" y="2406.74" width="425.119" height="25" style="fill:rgb(240,240,240);"/>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,-904.625,338.636)">
+            <text x="1222.08px" y="46.193px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:41.667px;">E</text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,-904.599,51.0871)">
+            <text x="1222.08px" y="46.193px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:41.667px;">D</text>
+        </g>
+        <g transform="matrix(2.65074,0,0,2.44785,1120.08,516.711)">
+            <g transform="matrix(1,0,0,1,-144,-72)">
+                <g transform="matrix(0,-1,-1,0,188.068,187.124)">
+                    <clipPath id="_clip1">
+                        <rect x="69.564" y="-89.132" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip1)">
+                        <path d="M69.564,72.472L161.628,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,207.08,206.136)">
+                    <clipPath id="_clip2">
+                        <rect x="88.576" y="-70.12" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip2)">
+                        <path d="M88.576,72.472L180.64,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,226.092,225.149)">
+                    <clipPath id="_clip3">
+                        <rect x="107.589" y="-51.108" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip3)">
+                        <path d="M107.589,72.472L199.652,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,245.105,244.161)">
+                    <clipPath id="_clip4">
+                        <rect x="126.601" y="-32.095" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip4)">
+                        <path d="M126.601,72.472L218.665,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,264.117,263.173)">
+                    <clipPath id="_clip5">
+                        <rect x="145.613" y="-13.083" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip5)">
+                        <path d="M145.613,72.472L237.677,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,283.129,282.185)">
+                    <clipPath id="_clip6">
+                        <rect x="164.625" y="5.929" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip6)">
+                        <path d="M164.625,72.472L256.689,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,302.141,301.198)">
+                    <clipPath id="_clip7">
+                        <rect x="183.638" y="24.941" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip7)">
+                        <path d="M183.638,72.472L275.701,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,321.154,320.21)">
+                    <clipPath id="_clip8">
+                        <rect x="202.65" y="43.954" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip8)">
+                        <path d="M202.65,72.472L294.714,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0,-1,-1,0,340.166,339.222)">
+                    <clipPath id="_clip9">
+                        <rect x="221.662" y="62.966" width="92.064" height="171.11" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip9)">
+                        <path d="M221.662,72.472L313.726,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,-79.8555)">
+                    <clipPath id="_clip10">
+                        <rect x="106.09" y="105.352" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip10)">
+                        <path d="M106.09,111.928L277.2,111.928" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,-53.5516)">
+                    <clipPath id="_clip11">
+                        <rect x="106.09" y="79.048" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip11)">
+                        <path d="M106.09,98.776L277.2,98.776" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,-27.2477)">
+                    <clipPath id="_clip12">
+                        <rect x="106.09" y="52.744" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip12)">
+                        <path d="M106.09,85.624L277.2,85.624" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,-0.94375)">
+                    <clipPath id="_clip13">
+                        <rect x="106.09" y="26.44" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip13)">
+                        <path d="M106.09,72.472L277.2,72.472" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,25.3602)">
+                    <clipPath id="_clip14">
+                        <rect x="106.09" y="0.136" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip14)">
+                        <path d="M106.09,59.32L277.2,59.32" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,51.6641)">
+                    <clipPath id="_clip15">
+                        <rect x="106.09" y="-26.168" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip15)">
+                        <path d="M106.09,46.168L277.2,46.168" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,77.968)">
+                    <clipPath id="_clip16">
+                        <rect x="106.09" y="-52.472" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip16)">
+                        <path d="M106.09,33.016L277.2,33.016" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:0.8px;stroke-linecap:round;stroke-miterlimit:10;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,7.01713,-6.0568)">
+                    <text x="103.176px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(212,110,91);">L1</text>
+                </g>
+                <g transform="matrix(1,0,0,1,159.729,-6.0568)">
+                    <text x="102.895px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(95,170,125);">S2</text>
+                </g>
+                <g transform="matrix(1,0,0,1,139.927,-6.0568)">
+                    <text x="102.895px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(95,170,125);">S1</text>
+                </g>
+                <g transform="matrix(1,0,0,1,120.133,-6.0568)">
+                    <text x="104.841px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(197,150,80);">I4</text>
+                </g>
+                <g transform="matrix(1,0,0,1,100.673,-6.0568)">
+                    <text x="104.841px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(197,150,80);">I3</text>
+                </g>
+                <g transform="matrix(1,0,0,1,81.2869,-6.0568)">
+                    <text x="104.841px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(197,150,80);">I2</text>
+                </g>
+                <g transform="matrix(1,0,0,1,63.0234,-6.0568)">
+                    <text x="104.841px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(197,150,80);">I1</text>
+                </g>
+                <g transform="matrix(1,0,0,1,43.5636,-6.0568)">
+                    <text x="103.176px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(212,110,91);">L3</text>
+                </g>
+                <g transform="matrix(1,0,0,1,24.7289,-6.0568)">
+                    <text x="103.176px" y="135.918px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(212,110,91);">L2</text>
+                </g>
+                <text x="22.387px" y="34.596px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Always colonized</text>
+                <text x="10.981px" y="47.81px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">&gt;2W until clearance</text>
+                <text x="10.981px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">&lt;2W until clearance</text>
+                <text x="43.496px" y="74.114px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">At clearance</text>
+                <text x="30.715px" y="87.266px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">2Mth clearance</text>
+                <text x="69.652px" y="100.355px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Family</text>
+                <text x="11.262px" y="113.507px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Always decolonized</text>
+                <g>
+                    <clipPath id="_clip17">
+                        <rect x="106.09" y="25.496" width="171.11" height="92.064" clip-rule="nonzero"/>
+                    </clipPath>
+                    <g clip-path="url(#_clip17)">
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M106.09,105.352L125.102,105.352L125.102,118.504L106.09,118.504L106.09,105.352" style="fill:rgb(235,243,251);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M125.102,105.352L144.114,105.352L144.114,118.504L125.102,118.504L125.102,105.352" style="fill:rgb(211,228,243);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M144.114,105.352L163.127,105.352L163.127,118.504L144.114,118.504L144.114,105.352" style="fill:rgb(230,240,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M163.127,105.352L182.139,105.352L182.139,118.504L163.127,118.504L163.127,105.352" style="fill:rgb(199,220,239);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M182.139,105.352L201.151,105.352L201.151,118.504L182.139,118.504L182.139,105.352" style="fill:rgb(145,195,222);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M201.151,105.352L220.163,105.352L220.163,118.504L201.151,118.504L201.151,105.352" style="fill:rgb(191,216,237);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M220.163,105.352L239.176,105.352L239.176,118.504L220.163,118.504L220.163,105.352" style="fill:rgb(230,240,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M239.176,105.352L258.188,105.352L258.188,118.504L239.176,118.504L239.176,105.352" style="fill:rgb(238,245,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-79.8555)">
+                            <path d="M258.188,105.352L277.2,105.352L277.2,118.504L258.188,118.504L258.188,105.352" style="fill:rgb(230,240,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M106.09,92.2L125.102,92.2L125.102,105.352L106.09,105.352L106.09,92.2" style="fill:rgb(238,245,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M125.102,92.2L144.114,92.2L144.114,105.352L125.102,105.352L125.102,92.2" style="fill:rgb(214,230,244);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M144.114,92.2L163.127,92.2L163.127,105.352L144.114,105.352L144.114,92.2" style="fill:rgb(229,239,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M163.127,92.2L182.139,92.2L182.139,105.352L163.127,105.352L163.127,92.2" style="fill:rgb(205,224,241);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M182.139,92.2L201.151,92.2L201.151,105.352L182.139,105.352L182.139,92.2" style="fill:rgb(199,220,239);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M201.151,92.2L220.163,92.2L220.163,105.352L201.151,105.352L201.151,92.2" style="fill:rgb(220,233,246);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M220.163,92.2L239.176,92.2L239.176,105.352L220.163,105.352L220.163,92.2" style="fill:rgb(205,224,241);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M239.176,92.2L258.188,92.2L258.188,105.352L239.176,105.352L239.176,92.2" style="fill:rgb(175,209,231);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-53.5516)">
+                            <path d="M258.188,92.2L277.2,92.2L277.2,105.352L258.188,105.352L258.188,92.2" style="fill:rgb(238,245,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M106.09,79.048L125.102,79.048L125.102,92.2L106.09,92.2L106.09,79.048" style="fill:rgb(228,239,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M125.102,79.048L144.114,79.048L144.114,92.2L125.102,92.2L125.102,79.048" style="fill:rgb(239,246,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M144.114,79.048L163.127,79.048L163.127,92.2L144.114,92.2L144.114,79.048" style="fill:rgb(217,232,245);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M163.127,79.048L182.139,79.048L182.139,92.2L163.127,92.2L163.127,79.048" style="fill:rgb(175,209,231);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M182.139,79.048L201.151,79.048L201.151,92.2L182.139,92.2L182.139,79.048" style="fill:rgb(217,232,245);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M201.151,79.048L220.163,79.048L220.163,92.2L201.151,92.2L201.151,79.048" style="fill:rgb(239,246,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M220.163,79.048L239.176,79.048L239.176,92.2L220.163,92.2L220.163,79.048" style="fill:rgb(175,209,231);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M239.176,79.048L258.188,79.048L258.188,92.2L239.176,92.2L239.176,79.048" style="fill:rgb(175,209,231);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-27.2477)">
+                            <path d="M258.188,79.048L277.2,79.048L277.2,92.2L258.188,92.2L258.188,79.048" style="fill:rgb(239,246,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M106.09,65.896L125.102,65.896L125.102,79.048L106.09,79.048L106.09,65.896" style="fill:rgb(245,250,254);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M125.102,65.896L144.114,65.896L144.114,79.048L125.102,79.048L125.102,65.896" style="fill:rgb(204,223,241);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M144.114,65.896L163.127,65.896L163.127,79.048L144.114,79.048L144.114,65.896" style="fill:rgb(239,246,252);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M163.127,65.896L182.139,65.896L182.139,79.048L163.127,79.048L163.127,65.896" style="fill:rgb(198,219,239);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M182.139,65.896L201.151,65.896L201.151,79.048L182.139,79.048L182.139,65.896" style="fill:rgb(220,233,246);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M201.151,65.896L220.163,65.896L220.163,79.048L201.151,79.048L201.151,65.896" style="fill:rgb(223,235,247);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M220.163,65.896L239.176,65.896L239.176,79.048L220.163,79.048L220.163,65.896" style="fill:rgb(206,224,242);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M239.176,65.896L258.188,65.896L258.188,79.048L239.176,79.048L239.176,65.896" style="fill:rgb(140,192,221);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,-0.94375)">
+                            <path d="M258.188,65.896L277.2,65.896L277.2,79.048L258.188,79.048L258.188,65.896" style="fill:rgb(234,242,251);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M106.09,52.744L125.102,52.744L125.102,65.896L106.09,65.896L106.09,52.744" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M125.102,52.744L144.114,52.744L144.114,65.896L125.102,65.896L125.102,52.744" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M144.114,52.744L163.127,52.744L163.127,65.896L144.114,65.896L144.114,52.744" style="fill:rgb(242,247,253);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M163.127,52.744L182.139,52.744L182.139,65.896L163.127,65.896L163.127,52.744" style="fill:rgb(236,244,251);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M182.139,52.744L201.151,52.744L201.151,65.896L182.139,65.896L182.139,52.744" style="fill:rgb(208,226,242);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M201.151,52.744L220.163,52.744L220.163,65.896L201.151,65.896L201.151,52.744" style="fill:rgb(231,241,250);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M220.163,52.744L239.176,52.744L239.176,65.896L220.163,65.896L220.163,52.744" style="fill:rgb(208,226,242);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M239.176,52.744L258.188,52.744L258.188,65.896L239.176,65.896L239.176,52.744" style="fill:rgb(46,126,188);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,25.3602)">
+                            <path d="M258.188,52.744L277.2,52.744L277.2,65.896L258.188,65.896L258.188,52.744" style="fill:rgb(199,219,239);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M106.09,39.592L125.102,39.592L125.102,52.744L106.09,52.744L106.09,39.592" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M125.102,39.592L144.114,39.592L144.114,52.744L125.102,52.744L125.102,39.592" style="fill:rgb(245,250,254);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M144.114,39.592L163.127,39.592L163.127,52.744L144.114,52.744L144.114,39.592" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M163.127,39.592L182.139,39.592L182.139,52.744L163.127,52.744L163.127,39.592" style="fill:rgb(244,249,254);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M182.139,39.592L201.151,39.592L201.151,52.744L182.139,52.744L182.139,39.592" style="fill:rgb(228,239,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M201.151,39.592L220.163,39.592L220.163,52.744L201.151,52.744L201.151,39.592" style="fill:rgb(247,251,255);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M220.163,39.592L239.176,39.592L239.176,52.744L220.163,52.744L220.163,39.592" style="fill:rgb(234,242,251);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M239.176,39.592L258.188,39.592L258.188,52.744L239.176,52.744L239.176,39.592" style="fill:rgb(8,48,107);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,51.6641)">
+                            <path d="M258.188,39.592L277.2,39.592L277.2,52.744L258.188,52.744L258.188,39.592" style="fill:rgb(174,209,231);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M106.09,26.44L125.102,26.44L125.102,39.592L106.09,39.592L106.09,26.44" style="fill:rgb(240,246,253);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M125.102,26.44L144.114,26.44L144.114,39.592L125.102,39.592L125.102,26.44" style="fill:rgb(209,226,243);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M144.114,26.44L163.127,26.44L163.127,39.592L144.114,39.592L144.114,26.44" style="fill:rgb(227,238,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M163.127,26.44L182.139,26.44L182.139,39.592L163.127,39.592L163.127,26.44" style="fill:rgb(213,229,244);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M182.139,26.44L201.151,26.44L201.151,39.592L182.139,39.592L182.139,26.44" style="fill:rgb(207,225,242);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M201.151,26.44L220.163,26.44L220.163,39.592L201.151,39.592L201.151,26.44" style="fill:rgb(227,238,249);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M220.163,26.44L239.176,26.44L239.176,39.592L220.163,39.592L220.163,26.44" style="fill:rgb(161,203,226);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M239.176,26.44L258.188,26.44L258.188,39.592L239.176,39.592L239.176,26.44" style="fill:rgb(199,219,239);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,0,77.968)">
+                            <path d="M258.188,26.44L277.2,26.44L277.2,39.592L258.188,39.592L258.188,26.44" style="fill:rgb(236,244,251);fill-rule:nonzero;stroke:white;stroke-width:0.5px;stroke-miterlimit:10;"/>
+                        </g>
+                        <g>
+                            <text x="112.815px" y="34.658px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">5 <tspan x="129.037px " y="34.658px ">1</tspan>2 <tspan x="150.819px 156.379px 167.041px " y="34.658px 34.658px 34.658px ">7 1</tspan>6</text>
+                            <text x="186.082px" y="34.658px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">26</text>
+                            <text x="205.095px" y="34.658px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">18 <tspan x="226.877px " y="34.658px ">7</tspan></text>
+                            <text x="245.9px" y="34.658px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">4</text>
+                            <text x="264.912px" y="34.658px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">7</text>
+                        </g>
+                        <g>
+                            <text x="112.815px" y="47.81px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">4 <tspan x="129.041px 133.859px " y="47.81px 47.81px ">11</tspan></text>
+                            <text x="150.839px" y="47.81px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">7 <tspan x="167.065px " y="47.81px ">1</tspan>4</text>
+                            <text x="186.082px" y="47.81px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">16 <tspan x="207.869px 213.43px 224.095px " y="47.81px 47.81px 47.81px ">9 1</tspan>4</text>
+                            <text x="243.119px" y="47.81px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">21 <tspan x="264.906px " y="47.81px ">4</tspan></text>
+                        </g>
+                        <g>
+                            <text x="112.815px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">7</text>
+                            <text x="131.827px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">3 <tspan x="148.049px " y="60.962px ">1</tspan>0</text>
+                            <text x="167.071px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">21</text>
+                            <text x="186.083px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">10 <tspan x="207.865px 213.425px 224.087px " y="60.962px 60.962px 60.962px ">3 2</tspan>1</text>
+                            <text x="243.119px" y="60.962px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">21 <tspan x="264.901px " y="60.962px ">3</tspan></text>
+                        </g>
+                        <g>
+                            <text x="112.815px" y="74.114px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">2 <tspan x="129.037px " y="74.114px ">1</tspan>5 <tspan x="150.819px 156.379px 167.041px " y="74.114px 74.114px 74.114px ">3 1</tspan>6 <tspan x="188.823px " y="74.114px ">9</tspan></text>
+                            <text x="207.875px" y="74.114px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">9 <tspan x="224.097px " y="74.114px ">1</tspan>4</text>
+                            <text x="243.118px" y="74.114px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">27 <tspan x="264.9px " y="74.114px ">5</tspan></text>
+                        </g>
+                        <g>
+                            <text x="150.839px" y="87.266px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">3</text>
+                            <text x="169.852px" y="87.266px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">4 <tspan x="186.073px " y="87.266px ">1</tspan>3 <tspan x="207.855px 213.415px 224.077px " y="87.266px 87.266px 87.266px ">6 1</tspan>3</text>
+                            <text x="243.119px" y="87.266px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:white;">44</text>
+                            <text x="262.132px" y="87.266px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">16</text>
+                        </g>
+                        <text x="131.827px" y="100.418px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">2</text>
+                        <g>
+                            <text x="169.852px" y="100.418px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">2 <tspan x="188.851px 194.411px 207.85px 213.41px 226.849px " y="100.418px 100.418px 100.418px 100.418px 100.418px ">7 1 5</tspan></text>
+                            <text x="243.119px" y="100.418px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:white;">62</text>
+                            <text x="262.131px" y="100.418px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">21</text>
+                        </g>
+                        <g>
+                            <text x="112.815px" y="113.57px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">3 <tspan x="129.037px " y="113.57px ">1</tspan>3 <tspan x="150.819px 156.379px 167.041px " y="113.57px 113.57px 113.57px ">7 1</tspan>2</text>
+                            <text x="186.083px" y="113.57px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">14 <tspan x="207.865px 213.425px 224.087px " y="113.57px 113.57px 113.57px ">7 2</tspan>3</text>
+                            <text x="243.119px" y="113.57px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">16 <tspan x="264.901px " y="113.57px ">5</tspan></text>
+                        </g>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,0,-3.57833)">
+                    <text x="124.681px" y="19.496px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Group level sample proportion</text>
+                </g>
+                <g transform="matrix(0.494219,-0,-0,0.494219,-257.688,-125.828)">
+                    <path d="M1073.95,295.009L1080.02,298.044L1073.95,301.079C1075.47,299.562 1075.47,296.527 1073.95,295.009Z"/>
+                    <path d="M737.289,298.044L1075.16,298.044" style="fill:none;stroke:black;stroke-width:2.02px;stroke-linecap:round;"/>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.34634,0,0,1.34597,-616.511,-2524.64)">
+            <rect x="1021.33" y="1916.71" width="121.352" height="45.48" style="fill:rgb(240,240,240);"/>
+        </g>
+        <g transform="matrix(0.735033,0,0,3.53659,50.0199,-6662.21)">
+            <rect x="1021.33" y="1916.71" width="121.352" height="45.48" style="fill:rgb(240,240,240);"/>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,-364.378,-2188.71)">
+            <text x="869.387px" y="1874.61px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:20.833px;">T<tspan x="881.717px 886.721px 904.452px 916.415px 922.58px 933.373px 938.378px 950.34px 961.133px " y="1874.61px 1874.61px 1874.61px 1874.61px 1874.61px 1874.61px 1874.61px 1874.61px 1874.61px ">ime since</tspan></text>
+            <text x="865.893px" y="1896.13px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:20.833px;">e<tspan x="877.856px 889.819px 895.984px 907.946px 915.26px 920.265px 932.228px 944.191px 950.356px 964.628px " y="1896.13px 1896.13px 1896.13px 1896.13px 1896.13px 1896.13px 1896.13px 1896.13px 1896.13px 1896.13px ">ntering S1</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,-571.442,-2389.37)">
+            <text x="1056.24px" y="2113.11px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:20.833px;">≤<tspan x="1068.05px 1080.01px 1091.98px " y="2113.11px 2113.11px 2113.11px ">30D</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,-571.675,-2312.77)">
+            <text x="1055.87px" y="2113.11px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:20.833px;">&gt;<tspan x="1068.42px 1080.38px 1092.34px " y="2113.11px 2113.11px 2113.11px ">30D</tspan></text>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1369.65,362.51)">
+            <path d="M71.79,105.05L98.81,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1447.66,434.547)">
+            <clipPath id="_clip18">
+                <rect x="101.854" y="-15.206" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip18)">
+                <path d="M101.854,105.05L128.874,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1525.66,506.585)">
+            <path d="M131.918,105.05L158.938,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1603.67,578.622)">
+            <path d="M161.982,105.05L189.002,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1681.68,650.659)">
+            <path d="M192.046,105.05L219.066,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1768.15,722.697)">
+            <path d="M222.11,105.05L249.13,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.651,0,0,2.4481,870.941,-65.9796)">
+            <clipPath id="_clip19">
+                <rect x="85.3" y="78.03" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip19)">
+                <path d="M85.3,98.295L235.62,98.295" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.03px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,64.79)">
+            <text x="11.019px" y="49.283px" style="font-family:'Arial-ItalicMT', 'Arial', sans-serif;font-style:italic;font-size:10px;fill:rgb(33,33,33);">K. pneumoniae</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,64.79)">
+            <text x="51.066px" y="35.773px" style="font-family:'Arial-ItalicMT', 'Arial', sans-serif;font-style:italic;font-size:10px;fill:rgb(33,33,33);">E. coli</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="82.519px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="109.802px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">10</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="139.866px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">20</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="169.93px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">30</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="199.993px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">40</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="230.058px" y="119.076px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">50</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="136.835px" y="132.342px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);"># Samples</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="11.019px" y="101.743px" style="font-family:'Arial-ItalicMT', 'Arial', sans-serif;font-style:italic;font-size:10px;fill:rgb(33,33,33);">K. pneumoniae</text>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,15.6878)">
+            <text x="51.066px" y="88.233px" style="font-family:'Arial-ItalicMT', 'Arial', sans-serif;font-style:italic;font-size:10px;fill:rgb(33,33,33);">E. coli</text>
+        </g>
+        <g transform="matrix(2.651,0,0,2.4481,870.941,-132.127)">
+            <clipPath id="_clip20">
+                <rect x="85.3" y="105.05" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip20)">
+                <path d="M85.3,111.805L235.62,111.805" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.03px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,-61.2228)">
+            <rect x="85.3" y="94.918" width="27.058" height="6.755" style="fill:rgb(113,212,169);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,-125.966)">
+            <clipPath id="_clip21">
+                <rect x="85.3" y="105.05" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip21)">
+                <rect x="85.3" y="108.428" width="75.16" height="6.755" style="fill:rgb(113,212,169);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,-61.2228)">
+            <clipPath id="_clip22">
+                <rect x="85.3" y="78.03" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip22)">
+                <rect x="112.358" y="94.918" width="27.058" height="6.755" style="fill:rgb(210,43,43);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,-125.966)">
+            <clipPath id="_clip23">
+                <rect x="85.3" y="105.05" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip23)">
+                <rect x="160.46" y="108.428" width="69.147" height="6.755" style="fill:rgb(210,43,43);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1369.65,362.51)">
+            <path d="M71.79,105.05L98.81,105.05" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.651,0,0,2.1783,870.941,-8.90997)">
+            <path d="M85.3,91.54L235.62,91.54" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.74px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.651,0,0,2.1783,870.941,-132.511)">
+            <path d="M85.3,118.56L235.62,118.56" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.74px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1233.53,439.109)">
+            <clipPath id="_clip24">
+                <rect x="71.79" y="-97.73" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip24)">
+                <path d="M71.79,52.59L98.81,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1311.54,511.146)">
+            <clipPath id="_clip25">
+                <rect x="101.854" y="-67.666" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip25)">
+                <path d="M101.854,52.59L128.874,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1389.54,583.184)">
+            <clipPath id="_clip26">
+                <rect x="131.918" y="-37.602" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip26)">
+                <path d="M131.918,52.59L158.938,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1467.55,655.221)">
+            <clipPath id="_clip27">
+                <rect x="161.982" y="-7.538" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip27)">
+                <path d="M161.982,52.59L189.002,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1545.56,727.259)">
+            <clipPath id="_clip28">
+                <rect x="192.046" y="22.526" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip28)">
+                <path d="M192.046,52.59L219.066,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.05px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1623.57,799.296)">
+            <clipPath id="_clip29">
+                <rect x="222.11" y="52.59" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip29)">
+                <path d="M222.11,52.59L249.13,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1623.57,722.697)">
+            <clipPath id="_clip30">
+                <rect x="222.11" y="52.59" width="27.02" height="150.32" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip30)">
+                <path d="M222.11,52.59L249.13,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.651,0,0,2.4481,870.941,138.696)">
+            <clipPath id="_clip31">
+                <rect x="85.3" y="25.57" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip31)">
+                <path d="M85.3,45.835L235.62,45.835" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.03px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.651,0,0,2.4481,870.941,72.8992)">
+            <clipPath id="_clip32">
+                <rect x="85.3" y="52.59" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip32)">
+                <path d="M85.3,59.345L235.62,59.345" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.03px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,141.078)">
+            <rect x="85.3" y="42.457" width="24.051" height="6.755" style="fill:rgb(113,212,169);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,76.334)">
+            <clipPath id="_clip33">
+                <rect x="85.3" y="52.59" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip33)">
+                <rect x="85.3" y="55.968" width="81.173" height="6.755" style="fill:rgb(113,212,169);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,141.078)">
+            <clipPath id="_clip34">
+                <rect x="85.3" y="25.57" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip34)">
+                <rect x="109.351" y="42.457" width="3.006" height="6.755" style="fill:rgb(210,43,43);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59473,0,0,2.39614,875.741,76.334)">
+            <clipPath id="_clip35">
+                <rect x="85.3" y="52.59" width="150.32" height="27.02" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip35)">
+                <rect x="166.473" y="55.968" width="3.006" height="6.755" style="fill:rgb(210,43,43);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1233.53,439.109)">
+            <path d="M71.79,52.59L98.81,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.39614,-2.59473,0,1632.03,799.296)">
+            <path d="M222.11,52.59L249.13,52.59" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.651,0,0,2.1783,870.941,181.963)">
+            <path d="M85.3,39.08L235.62,39.08" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.74px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.651,0,0,2.1783,870.941,58.3614)">
+            <path d="M85.3,66.1L235.62,66.1" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.74px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(1.29937,0,0,2.19439,-1160.15,-3472.63)">
+            <g transform="matrix(2.82848,0,0,0.509598,1526.16,1498.43)">
+                <g transform="matrix(0.35645,-0,-0,1.08184,-208.856,193.995)">
+                    <use xlink:href="#_Image36" x="666.22" y="34.339" width="447.573px" height="32.407px" transform="matrix(0.999048,0,0,0.982024,0,0)"/>
+                </g>
+            </g>
+            <g transform="matrix(1.04535,0,0,1.55717,1790.52,1248.22)">
+                <rect x="32.919" y="238.349" width="20" height="7" style="fill:rgb(210,43,43);stroke:white;stroke-width:1.96px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+            <g transform="matrix(1.04265,0,0,1.55717,1812.42,1248.22)">
+                <rect x="115.934" y="238.349" width="20" height="7" style="fill:rgb(113,212,169);stroke:white;stroke-width:1.96px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+            <g transform="matrix(2.15208,0,0,1.17678,1565.26,1586.15)">
+                <text x="22.845px" y="35.51px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:10px;fill:rgb(33,33,33);">Sample CPE status</text>
+            </g>
+            <g transform="matrix(2.15208,0,0,1.17678,1719.81,1570.53)">
+                <text x="60.919px" y="49.651px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Positive</text>
+            </g>
+            <g transform="matrix(2.15208,0,0,1.17678,1647.63,1569.36)">
+                <text x="143.934px" y="49.651px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Negative</text>
+            </g>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,52.1344,-2282.86)">
+            <text x="47.025px" y="2436.64px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;">N<tspan x="65.53px 72.928px 81.705px 90.482px 106.204px 114.981px 129.337px 136.734px " y="2436.64px 2436.64px 2436.64px 2436.64px 2436.64px 2436.64px 2436.64px 2436.64px "> (total)</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,81.3736,-2316.82)">
+            <text x="129.659px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(212,110,91);">L<tspan x="145.382px " y="2440.87px ">1</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,127.491,-2316.82)">
+            <text x="129.659px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(212,110,91);">L<tspan x="145.382px " y="2440.87px ">2</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,173.608,-2316.82)">
+            <text x="129.659px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(212,110,91);">L<tspan x="145.382px " y="2440.87px ">3</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,219.725,-2316.82)">
+            <text x="133.822px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(197,150,80);">I<tspan x="141.219px " y="2440.87px ">1</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,265.843,-2316.82)">
+            <text x="133.822px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(197,150,80);">I<tspan x="141.219px " y="2440.87px ">2</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,311.96,-2316.82)">
+            <text x="133.822px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(197,150,80);">I<tspan x="141.219px " y="2440.87px ">3</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,358.077,-2316.82)">
+            <text x="133.822px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(197,150,80);">I<tspan x="141.219px " y="2440.87px ">4</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,404.194,-2316.82)">
+            <text x="128.255px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(95,170,125);">S<tspan x="145.382px " y="2440.87px ">1</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,450.312,-2316.82)">
+            <text x="128.255px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:25px;fill:rgb(95,170,125);">S<tspan x="145.382px " y="2440.87px ">2</tspan></text>
+        </g>
+        <g transform="matrix(1.2543,0,0,2.11827,55.6721,-3343.27)">
+            <g transform="matrix(1.04444,0,0,0.571116,20.7812,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(212,110,91);">1<tspan x="144.66px " y="2440.87px ">8</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,57.5486,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(212,110,91);">6<tspan x="144.66px " y="2440.87px ">7</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,94.316,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(212,110,91);">3<tspan x="144.66px " y="2440.87px ">4</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,131.083,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(197,150,80);">7<tspan x="144.66px " y="2440.87px ">8</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,167.851,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(197,150,80);">9<tspan x="144.66px " y="2440.87px ">9</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,204.618,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(197,150,80);">5<tspan x="144.66px " y="2440.87px ">6</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,241.386,498.687)">
+                <text x="132.698px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(197,150,80);">9<tspan x="144.66px " y="2440.87px ">7</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,278.153,498.687)">
+                <text x="126.589px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(95,170,125);">1<tspan x="137.402px 149.365px " y="2440.87px 2440.87px ">19</tspan></text>
+            </g>
+            <g transform="matrix(1.04444,0,0,0.571116,314.92,498.687)">
+                <text x="131.996px" y="2440.87px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:rgb(95,170,125);">3<tspan x="143.959px " y="2440.87px ">6</tspan></text>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="183.202px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.0</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="156.892px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.1</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="130.582px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.2</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="104.271px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.3</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="77.961px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.4</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="51.651px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.5</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,168.356)">
+            <text x="23.776px" y="25.341px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">0.6</text>
+        </g>
+        <g transform="matrix(0,-2.39816,2.59692,0,129.375,168.356)">
+            <text x="-171.368px" y="17.792px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:10px;fill:rgb(33,33,33);">Proportion of CPE positive sample</text>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,511.888)">
+            <clipPath id="_clip37">
+                <rect x="44.683" y="-132.448" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip37)">
+                <path d="M44.683,36.376L205.2,36.376" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,385.695)">
+            <clipPath id="_clip38">
+                <rect x="44.683" y="-79.828" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip38)">
+                <path d="M44.683,62.686L205.2,62.686" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,259.503)">
+            <clipPath id="_clip39">
+                <rect x="44.683" y="-27.207" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip39)">
+                <path d="M44.683,88.996L205.2,88.996" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,133.311)">
+            <clipPath id="_clip40">
+                <rect x="44.683" y="25.413" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip40)">
+                <path d="M44.683,115.307L205.2,115.307" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,7.11852)">
+            <clipPath id="_clip41">
+                <rect x="44.683" y="78.034" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip41)">
+                <path d="M44.683,141.617L205.2,141.617" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,-119.074)">
+            <clipPath id="_clip42">
+                <rect x="44.683" y="130.654" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip42)">
+                <path d="M44.683,167.927L205.2,167.927" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,-245.266)">
+            <clipPath id="_clip43">
+                <rect x="44.683" y="183.275" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip43)">
+                <path d="M44.683,194.237L205.2,194.237" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:round;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,126.3)">
+            <rect x="46.466" y="36.376" width="14.268" height="160.785" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,229.368)">
+            <clipPath id="_clip44">
+                <rect x="44.683" y="-14.641" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip44)">
+                <rect x="64.301" y="36.376" width="14.268" height="117.807" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,196.407)">
+            <clipPath id="_clip45">
+                <rect x="44.683" y="-0.897" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip45)">
+                <rect x="82.137" y="36.376" width="14.268" height="131.551" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,204.496)">
+            <clipPath id="_clip46">
+                <rect x="44.683" y="-4.27" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip46)">
+                <rect x="99.972" y="36.376" width="14.268" height="128.178" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,161.354)">
+            <clipPath id="_clip47">
+                <rect x="44.683" y="13.72" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip47)">
+                <rect x="117.807" y="36.376" width="14.268" height="146.168" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,162.605)">
+            <clipPath id="_clip48">
+                <rect x="44.683" y="13.198" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip48)">
+                <rect x="135.642" y="36.376" width="14.268" height="145.646" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,284.221)">
+            <clipPath id="_clip49">
+                <rect x="44.683" y="-37.514" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip49)">
+                <rect x="153.478" y="36.376" width="14.268" height="94.934" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,336.915)">
+            <clipPath id="_clip50">
+                <rect x="44.683" y="-59.487" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip50)">
+                <rect x="171.313" y="36.376" width="14.268" height="72.961" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,301.567)">
+            <clipPath id="_clip51">
+                <rect x="44.683" y="-44.747" width="160.517" height="168.824" clip-rule="nonzero"/>
+            </clipPath>
+            <g clip-path="url(#_clip51)">
+                <rect x="189.148" y="36.376" width="14.268" height="87.701" style="fill:rgb(189,64,64);stroke:white;stroke-width:2.1px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+            </g>
+        </g>
+        <g transform="matrix(0,-2.98336,-3.23063,0,635.633,480.596)">
+            <path d="M-39.729,120.788L129.095,120.788" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.35px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(0,-2.98336,-3.23063,0,1052.48,959.478)">
+            <path d="M120.788,120.788L289.612,120.788" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.35px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,511.888)">
+            <path d="M44.683,36.376L205.2,36.376" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(2.59692,0,0,2.39816,129.375,-396.643)">
+            <path d="M44.683,205.2L205.2,205.2" style="fill:none;fill-rule:nonzero;stroke:rgb(205,205,205);stroke-width:1.68px;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+        </g>
+        <g transform="matrix(1.27389,0,0,1.20978,64.774,-2245.1)">
+            <g transform="matrix(1.02838,-0,-0,1,-7.43095,1882.63)">
+                <path d="M373.847,116.349L373.847,128.849" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M445.78,116.349L445.78,128.849" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M373.847,122.599L445.78,122.599" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+        </g>
+        <g transform="matrix(3.1414,0,0,1.20508,-915.82,-2235.7)">
+            <g transform="matrix(0.417025,-0,-0,1.00389,309.138,1882.15)">
+                <path d="M162.79,116.349L162.79,128.849" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M340.178,116.349L340.178,128.849" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M162.79,122.599L340.178,122.599" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+        </g>
+        <g transform="matrix(2.8039,0,0,1.20508,-672.381,-2274.33)">
+            <path d="M377.026,2005.23L451.001,2005.23" style="fill:none;stroke:black;stroke-width:2.5px;stroke-linecap:square;"/>
+        </g>
+        <g transform="matrix(3.46301e-17,-0.522267,1.30496,7.37901e-17,-2231.99,377.682)">
+            <path d="M377.026,2005.23L451.001,2005.23" style="fill:none;stroke:black;stroke-width:5.43px;"/>
+        </g>
+        <g transform="matrix(3.46301e-17,-0.522267,1.30496,7.37901e-17,-2024.57,377.682)">
+            <path d="M377.026,2005.23L451.001,2005.23" style="fill:none;stroke:black;stroke-width:5.43px;"/>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,91.4439,-2230.82)">
+            <text x="272.943px" y="1965.93px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:37.5px;">*<tspan x="288.214px 303.485px 318.756px " y="1965.93px 1965.93px 1965.93px ">***</tspan></text>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,54.8888,-2263.33)">
+            <path d="M409.902,2215.23C411.1,2115.28 480.463,2034.27 548.731,2033.5" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linecap:square;"/>
+        </g>
+        <g transform="matrix(1.31004,0,0,1.20978,54.8888,-2263.33)">
+            <g transform="matrix(1,-0,-0,1,0.319799,1897.69)">
+                <path d="M554.661,77.672L542.161,77.672" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M554.661,193.948L542.161,193.948" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                <path d="M548.411,77.672L548.411,193.948" style="fill:none;stroke:black;stroke-width:4.17px;stroke-linecap:square;"/>
+            </g>
+        </g>
+        <g transform="matrix(1.31004,0,0,0.657591,790.037,-1156.62)">
+            <path d="M548.731,1975.37L548.731,2091.64" style="fill:none;stroke:black;stroke-width:5.18px;stroke-linecap:round;"/>
+        </g>
+        <g transform="matrix(8.02171e-17,1.20978,-1.31004,7.40774e-17,4197.61,-1214.85)">
+            <text x="1126.66px" y="2059.57px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:33.333px;">*<tspan x="1140.24px 1153.81px 1167.39px " y="2059.57px 2059.57px 2059.57px ">***</tspan></text>
+        </g>
+    </g>
+    <defs>
+        <image id="_Image36" width="448px" height="33px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcAAAAAhCAYAAABOSnvgAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABnUlEQVR4nO3ZPW7bQBBA4ccFycICfQkl7lxtmy45iNukymmS0odJvZ0rJ7qECbkgFws3liCkzY9gzfu65bCY7oHLjhOllGvgHXANXAE9kiS9XRV4Bp6AXznnp8OgK6V0wAfgM3Bznv0kSfovHoHvOecfXSnlFrg/TMZxZBgGUkqklM63oiRJf6i1RmuNdV1ZluV0dNcDHwE2mw3b7Za+99ZTknR5aq3sdjv2+z3Ap8Trf75pmoyfJOli9X3PNE3Ho3eckqSQDKAkKSQDKEkKyQBKkkIygJKkkAygJCkkAyhJCskASpJCMoCSpJAMoCQpJAMoSQrJAEqSQjKAkqSQDKAkKSQDKEkKyQBKkkIygJKkkAygJCkkAyhJCskASpJCMoCSpJAMoCQpJAMoSQrJAEqSQkpABZjnmVrrmdeRJOnfqLUyz/Px2JVSboH7w5NxHBmGgZQSKfmBKEl6u1prtNZY15VlWU5Hdz3wAHwFvgA3y7L8/pIkSZfiEfiWc37oTp+WUibgPTABV8BwhuUkSfpbVuAZmIGfOefjHegL74JXfIruamkAAAAASUVORK5CYII="/>
+    </defs>
+</svg>

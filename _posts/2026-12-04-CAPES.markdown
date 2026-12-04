@@ -1,0 +1,38 @@
+---
+layout: post
+title: "Linking CPE decolonization with gut microbiome recovery and host inflammation"
+description: Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery
+image: '/images/posts/2026-12-04-CAPES/cohort.svg'
+preprint: https://www.medrxiv.org/content/10.64898/2026.12.02.26369364v1
+date: 2026-12-04
+tags: [Gut Microbiome]
+author: [jean-sebastien-gounot, on-yue-yuan, clarice-pohan, jing-ying-ting, niranjan-nagarajan]
+---
+
+How are AMR bacteria spontaneously decolonized in the gut after antibiotics? What microbial and host requirements enable this to happen? We explored this idea using ~900 samples from 286 subjects, including a new cohort of 142 subjects sampled over a year in Singapore, designed to capture different recovery trajectories.
+
+![](/images/posts/2026-12-04-CAPES/cohort.svg)
+
+Differential abundance analysis shows the complexity of microbial interactions with CPE carriers, identifying both shared and unique signatures of *E. coli* and *K. pneumoniae* (KP). Recognizing that gut microbiome recovery and CPE decolonization are likely not a single process, we leveraged our longitudinal datasets to identify main gut recovery trajectories and construct a recovery network spanning end-to-end microbial "states", from KP-rich to stable microbial states seen in most healthy individuals.
+
+![](/images/posts/2026-12-04-CAPES/network.svg)
+
+Importantly, this representation allowed us to find that intermediate states, despite showing relatively high microbial diversity, do not, for the most part, show a reduction in CPE prevalence; only stable states do! Instead, most of the long-term colonized subjects remain "stuck" in intermediate states.
+
+![](/images/posts/2026-12-04-CAPES/network_cpe.svg)
+
+Our recovery network encompasses different recovery streams: regenerating your gut microbiome diversity can take multiple paths with unique compositions. This heterogeneity can introduce important noise in abundance analyses. Using our network, we computationally isolated subjects following the main KP-rich recovery path and identified a tightly linked bacterial guild negatively correlated with KP abundance.
+
+![](/images/posts/2026-12-04-CAPES/guild.svg)
+
+Focusing on this guild and leveraging our state composition structure, we provide a detailed description of functional profiles across states and their links to gut microbiome recovery and CPE decolonization (based on pathway abundance). We found high heterogeneity in short-chain fatty acids and the importance of vitamins in reaching stability. More importantly, we identified an anti-inflammatory polyamine production pathway as the only functional signature associated with stability (and therefore CPE-decolonized states). This result correlates with ELISA inflammation biomarkers from 255 stools: intermediate states are associated with high host inflammation, while stable states are not.
+
+![](/images/posts/2026-12-04-CAPES/polyamines_elisa.svg)
+
+Digging into this idea, we found *Blautia* species, also overrepresented in our guild, to be one of the main polyamine-producing gene carriers, drawing a thread between host inflammation, bacterial anti-inflammatory species, *Blautia*, and CPE decolonization.
+
+We further expanded our network to 16 studies worldwide (including HMP2, PRISM, and many post-antibiotic recovery studies) and found that our recovery network view is recapitulated across cohorts. Importantly, older individuals are globally linked to intermediate states with higher inflammation, consistent with the inflammaging pattern, and are therefore more likely to experience CPE colonization even when "healthy".
+
+![](/images/posts/2026-12-04-CAPES/generalization.svg)
+
+This work opens exciting perspectives for both translational projects and a better understanding of gut microbiome diversity and dynamics in health and disease (more in our preprint). Many thanks to Dr. Marimuthu Kalisvar and Dr. Oon Tek from the Tan Tock Seng Hospital and the National Center for Infectious Diseases for making this study possible.
