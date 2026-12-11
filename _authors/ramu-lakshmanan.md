@@ -2,7 +2,7 @@
 username: ramu-lakshmanan
 name: Ramu Lakshmanan
 nick_name: Ramu
-position: Final Year Project Student
+position: Research Assistant
 email: ramulakshmanan12@u.nus.edu
 image: '/images/members/ramu-lakshmanan.jpg'
 linkedin: https://www.linkedin.com/in/r-laksh/ 

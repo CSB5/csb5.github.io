@@ -1,6 +1,7 @@
 ---
 username: erinda-rruci
 name: Erinda Rruci
+is_alumni: true
 position: Visiting PhD Student
 image: '/images/members/Erinda_Rruci.jpeg'
 email: erindarruci@biomed.au.dk

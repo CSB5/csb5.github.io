@@ -9,4 +9,4 @@ linkedin: https://www.linkedin.com/in/mun-geok-yew-a51210136/
 position: Research Assistant
 ---
 
-Bsc (Hons) / Aston University 
+**Bsc (Hons)** &nbsp;&nbsp; / &nbsp;&nbsp; Aston University 
