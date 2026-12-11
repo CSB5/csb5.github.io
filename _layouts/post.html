@@ -189,34 +189,54 @@ layout: default
 </div>
 <!-- end post -->
 
+{% comment %}Keep chronological navigation within the current post's activity group.{% endcomment %}
+{% if page.group_activity == true %}
+  {% assign navigation_posts = site.posts | where_exp: "post", "post.group_activity == true" %}
+{% else %}
+  {% assign navigation_posts = site.posts | where_exp: "post", "post.group_activity != true" %}
+{% endif %}
+{% assign older_post = nil %}
+{% assign newer_post = nil %}
+{% for navigation_post in navigation_posts %}
+  {% if navigation_post.url == page.url %}
+    {% assign older_index = forloop.index0 | plus: 1 %}
+    {% assign older_post = navigation_posts[older_index] %}
+    {% unless forloop.first %}
+      {% assign newer_index = forloop.index0 | minus: 1 %}
+      {% assign newer_post = navigation_posts[newer_index] %}
+    {% endunless %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
 <div class="container">
   <div class="post__navigation animate">
-    {% if page.previous.url %}
+    {% if older_post.url %}
     <div class="post__prev">
-      <a href="{{page.previous.url}}" class="prev__image">
-        <img class="lazy" data-src="{{site.baseurl}}{{page.previous.image}}" alt="{{ page.title }}">
+      <a href="{{older_post.url}}" class="prev__image">
+        <img class="lazy" data-src="{{site.baseurl}}{{older_post.image}}" alt="{{ page.title }}">
       </a>
       <div class="prev__box">
         <span class="post__nav post__nav__prev">Older post</span>
-        <h2 class="post__nav__title"><a href="{{page.previous.url}}">{{page.previous.title}}</a></h2>
+        <h2 class="post__nav__title"><a href="{{older_post.url}}">{{older_post.title}}</a></h2>
         <p class="post__nav__excerpt">
-          {% if page.previous.description %}{{ page.previous.description }}{% else %}{{ page.content | strip_html | truncate: 160 }}{% endif %}
+          {% if older_post.description %}{{ older_post.description }}{% else %}{{ page.content | strip_html | truncate: 160 }}{% endif %}
         </p>
       </div>
     </div>
     {% endif %}
 
-    {% if page.next.url %}
+    {% if newer_post.url %}
     <div class="post__next">
       <div class="next__box">
         <span class="post__nav post__nav__next">Newer post</span>
-        <h2 class="post__nav__title"><a href="{{page.next.url}}">{{page.next.title}}</a></h2>
+        <h2 class="post__nav__title"><a href="{{newer_post.url}}">{{newer_post.title}}</a></h2>
         <p class="post__nav__excerpt">
-          {% if page.next.description %}{{ page.next.description }}{% else %}{{ page.content | strip_html | truncate: 160 }}{% endif %}
+          {% if newer_post.description %}{{ newer_post.description }}{% else %}{{ page.content | strip_html | truncate: 160 }}{% endif %}
         </p>
       </div>
-      <a href="{{page.next.url}}" class="next__image">
-        <img class="lazy" data-src="{{site.baseurl}}{{page.next.image}}" alt="{{ page.title }}">
+      <a href="{{newer_post.url}}" class="next__image">
+        <img class="lazy" data-src="{{site.baseurl}}{{newer_post.image}}" alt="{{ page.title }}">
       </a>
     </div>
     {% endif %}
