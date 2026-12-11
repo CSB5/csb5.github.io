@@ -227,3 +227,9 @@
   -webkit-box-orient: vertical;
   color: var(--text-second-color);
 }
+// Keep the whole cover image visible, including while hovering over a card.
+.article__image.image-padded img,
+.article:hover .article__image.image-padded img {
+  object-fit: contain;
+  transform: none;
+}

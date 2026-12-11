@@ -46,7 +46,7 @@
                   </div>
                   {% endif %}
 
-                  <a class="article__image" href="{{post.url | prepend: site.baseurl}}">
+                  <a class="article__image{% if post.image_padding == true %} image-padded{% endif %}" href="{{post.url | prepend: site.baseurl}}">
                   {% if post.image %}
                     <img class="lazy" data-src="{{site.baseurl}}{{post.image}}" alt="{{post.title}}">
                   {% endif %}

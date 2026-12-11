@@ -659,3 +659,7 @@
     }
   }
 }
+
+.post-image.image-padded img {
+  object-fit: contain;
+}

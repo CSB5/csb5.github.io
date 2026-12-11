@@ -48,17 +48,18 @@ Creating/editing pages can be done directly on the GitHub webpage if you are not
    ```yaml
 ---
 layout: post
-title: [preferably short project title]
-description: [short one- or two-sentence summary of the project]
-image: [a pretty image that is going to be the thumbnail of your post]
-image_caption: (optional) [caption (or source) of the thumbnail image]
-date: (optional) [date of the publication or start of the project in the form of YYYY-MM-DD]
-tags: (optional) [list of topics]
-preprint: (optional) [link to the published preprint]
-paper: (optional) [link to the published paper]
-publication: (optional, must define the paper field) [Name of the conference/journal]
-code: (optional) [link to the code repository]
-author: [one or a list of authors]
+title: "Project title" # Preferably a short project title
+description: "A short summary of the project." # One or two sentences
+image: /images/posts/your-post-title/thumbnail.jpg # Thumbnail and post header image
+image_padding: true # Optional: show the full image with padding in thumbnails and the post header
+image_caption: "Image caption or source" # Optional: caption (or source) of the thumbnail image
+date: 2026-12-04 # Optional: publication or project start date in YYYY-MM-DD format
+tags: [Gut Microbiome] # Optional: list of topics
+preprint: "https://example.org/preprint" # Optional: link to the preprint
+paper: "https://example.org/paper" # Optional: link to the published paper
+publication: "Conference or journal name" # Optional: requires the paper field
+code: "https://github.com/username/project" # Optional: link to the code repository
+author: [mauricio, nok] # One author username or a list of author usernames
 featured: false
 ---
    ```

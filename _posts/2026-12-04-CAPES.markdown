@@ -3,6 +3,7 @@ layout: post
 title: "Linking CPE decolonization with gut microbiome recovery and host inflammation"
 description: Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery
 image: '/images/posts/2026-12-04-CAPES/cohort.svg'
+image_padding: true
 preprint: https://www.medrxiv.org/content/10.64898/2026.12.02.26369364v1
 date: 2026-12-04
 tags: [Gut Microbiome]
